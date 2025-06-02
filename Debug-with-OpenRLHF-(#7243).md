@@ -33,6 +33,12 @@ pip install -e .
 
 # Run
 
+Start Ray
+```
+ray start --head --node-ip-address 0.0.0.0 --num-gpus 8
+```
+
+Run
 ```
 ray job submit --address=http://0.0.0.0:8265 \
    -- python3 -m openrlhf.cli.train_ppo_ray \
