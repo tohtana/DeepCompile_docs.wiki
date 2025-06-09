@@ -66,7 +66,7 @@ ray job submit --address=http://0.0.0.0:8265 \
    --max_epochs 2 \
    --prompt_max_len 1024 \
    --generate_max_len 1024 \
-   --zero_stage 3 \
+   --zero_stage 1 \
    --actor_learning_rate 5e-7 \
    --critic_learning_rate 9e-6 \
    --init_kl_coef 0.01 \
