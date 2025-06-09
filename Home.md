@@ -13,3 +13,8 @@
 * [deepspeedai/DeepSpeed#7229](https://github.com/deepspeedai/DeepSpeed/issues/7229)
 * [deepspeedai/DeepSpeed#7311](https://github.com/deepspeedai/DeepSpeed/issues/7311)
 
+## Features
+
+* Reuse optimized graphs
+* Optimize activation checkpointing
+* Offload activations
