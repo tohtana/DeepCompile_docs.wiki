@@ -9,7 +9,7 @@ vLLM
 ```
 git clone -b tohtana/pt27 git@github.com:tohtana/vllm.git
 cd vllm
-pip install -e .
+VLLM_USE_PRECOMPILED=1 pip install -e .
 ```
 
 Ray
