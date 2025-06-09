@@ -2,7 +2,7 @@
 
 ## RPs
 
-* [Bug fixes regarding symint](https://github.com/deepspeedai/DeepSpeed/pull/7243)
+* [MERGED] [Bug fixes regarding symint](https://github.com/deepspeedai/DeepSpeed/pull/7243)
   * Supposed to solve [deepspeedai/DeepSpeed#7229](https://github.com/deepspeedai/DeepSpeed/issues/7229)
   * Tests throw an error, seems related to [deepspeedai/DeepSpeed#7311](https://github.com/deepspeedai/DeepSpeed/issues/7311)
   * [This commit](https://github.com/deepspeedai/DeepSpeed/pull/7243/commits/733257c07632b1f93c8bcab8fa270a4a5b8ac3c2) fixed the CI error
