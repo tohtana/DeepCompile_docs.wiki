@@ -19,14 +19,14 @@ pip install -U "ray[data,train,tune,serve]"
 
 OpenRLHF (modified for debugging)
 ```
-git clone -b tohtana/dc_z1_no_sync git@github.com:tohtana/OpenRLHF.git
+git clone -b tohtana/dc_pad_seq_dbg git@github.com:tohtana/OpenRLHF.git
 cd OpenRLHF
 pip install -e .
 ```
 
 DeepSpeed
 ```
-git clone -b tohtana/dc_fix_symint_input git@github.com:deepspeedai/DeepSpeed.git
+git clone -b tohtana/dc_z1_no_sync git@github.com:deepspeedai/DeepSpeed.git
 cd DeepSpeed
 pip install -e .
 ```
@@ -100,8 +100,10 @@ Branches used
 * DeepSpeed: [tohtana/dc_z1_no_sync](https://github.com/deepspeedai/DeepSpeed/commit/b6c70f9212cff46d782a3da291fc6138cd8da8d3)
 
 Forward time
+
 ![image](https://github.com/user-attachments/assets/3d8432e1-0c60-463e-a0d8-5ab762045be0)
 
 Backward time
+
 ![image](https://github.com/user-attachments/assets/07aa2e05-1f79-47f4-a6d4-ff8d9100d805)
 
