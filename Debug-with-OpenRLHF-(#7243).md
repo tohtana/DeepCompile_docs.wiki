@@ -19,7 +19,7 @@ pip install -U "ray[data,train,tune,serve]"
 
 OpenRLHF (modified for debugging)
 ```
-git clone -b tohtana/dc_pad_seq_dbg git@github.com:tohtana/OpenRLHF.git
+git clone -b tohtana/dc_z1_no_sync git@github.com:tohtana/OpenRLHF.git
 cd OpenRLHF
 pip install -e .
 ```
@@ -90,3 +90,7 @@ You can use a [launcher script](https://gist.github.com/tohtana/c941c818ce6ed265
 * Flash Attention currently doesn't work with compiler
   * [Verification script](https://github.com/tohtana/actor_debug_compile)
   * We can check again when PyTorch or Flash Attention is updated
+
+# Benchmark
+
+
