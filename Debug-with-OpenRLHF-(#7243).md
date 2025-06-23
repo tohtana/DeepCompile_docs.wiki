@@ -83,6 +83,8 @@ ray job submit --address=http://0.0.0.0:8265 \
    #  --flash_attn \
 ```
 
+You can use a [launcher script](https://gist.github.com/tohtana/c941c818ce6ed2654c4e2745cee7cfbc).
+
 # Issues
 
 * Flash Attention currently doesn't work with compiler
