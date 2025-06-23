@@ -53,6 +53,10 @@ See the script for command line args.
   * [Verification script](https://github.com/tohtana/actor_debug_compile)
   * We can check again when PyTorch or Flash Attention is updated
 
+* Compilation takes a long time
+  * Recompilation also happens several times
+  * Need a feature to save/restore modified graph
+
 # Benchmark
 
 Branches used
@@ -64,6 +68,10 @@ Branches used
 Conditions
 - Flash Attention / No DeepCompile (ppo_dc1_fa0_*)
 - SDPA / DeepCompile (ppo_dc1_fa1_*)
+
+- Model: meta-llama/Llama-3.1-8B-Instruct/ 
+- Micro batch size: micro_train_batch_size 
+- GPUs: 4xH200
 
 Forward time
 
