@@ -66,12 +66,10 @@ Branches used
 * DeepSpeed: [tohtana/dc_z1_no_sync](https://github.com/deepspeedai/DeepSpeed/commit/b6c70f9212cff46d782a3da291fc6138cd8da8d3)
 
 Conditions
-- Flash Attention / No DeepCompile (ppo_dc1_fa0_*)
-- SDPA / DeepCompile (ppo_dc1_fa1_*)
-
 - Model: meta-llama/Llama-3.1-8B-Instruct/ 
 - Micro batch size: micro_train_batch_size 
 - GPUs: 4xH200
+- Flash Attention / No DeepCompile (ppo_dc1_fa0_*) or SDPA / DeepCompile (ppo_dc1_fa1_*)
 
 Forward time
 
