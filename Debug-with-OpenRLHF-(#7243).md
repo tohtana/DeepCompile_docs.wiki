@@ -95,5 +95,13 @@ You can use a [launcher script](https://gist.github.com/tohtana/c941c818ce6ed265
 
 Branches used
 * OpenRLHF: [tohtana:tohtana/dc_pad_seq_dbg](https://github.com/tohtana/OpenRLHF/commit/846d734c776371f2b86f3d0a481182d1c34f767c)
+  * Added sync for time measurement
+  * Use SDPA when flash attention is specified with DeepCompile
 * DeepSpeed: [tohtana/dc_z1_no_sync](https://github.com/deepspeedai/DeepSpeed/commit/b6c70f9212cff46d782a3da291fc6138cd8da8d3)
+
+Forward time
+![image](https://github.com/user-attachments/assets/3d8432e1-0c60-463e-a0d8-5ab762045be0)
+
+Backward time
+![image](https://github.com/user-attachments/assets/07aa2e05-1f79-47f4-a6d4-ff8d9100d805)
 
