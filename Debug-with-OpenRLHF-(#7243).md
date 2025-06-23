@@ -62,15 +62,13 @@ Branches used
 * DeepSpeed: [tohtana/dc_z1_no_sync](https://github.com/deepspeedai/DeepSpeed/commit/b6c70f9212cff46d782a3da291fc6138cd8da8d3)
 
 Conditions
-- No Flash Attention / No DeepCompile (ppo_dc0_fa0_*)
 - Flash Attention / No DeepCompile (ppo_dc1_fa0_*)
 - SDPA / DeepCompile (ppo_dc1_fa1_*)
 
 Forward time
 
-![image](https://github.com/user-attachments/assets/3d8432e1-0c60-463e-a0d8-5ab762045be0)
+![image](https://github.com/user-attachments/assets/58be7b00-862a-49d3-881a-2e16c8a29545)
 
 Backward time
 
-![image](https://github.com/user-attachments/assets/07aa2e05-1f79-47f4-a6d4-ff8d9100d805)
-
+![image](https://github.com/user-attachments/assets/d1567dcb-2c58-4676-9d98-42aadbad8cb7)
