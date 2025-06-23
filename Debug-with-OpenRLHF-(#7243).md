@@ -67,7 +67,7 @@ Branches used
 
 Conditions
 - Model: meta-llama/Llama-3.1-8B-Instruct/ 
-- Micro batch size: micro_train_batch_size 
+- Micro batch size: 2
 - GPUs: 4xH200
 - Flash Attention / No DeepCompile (ppo_dc1_fa0_*) or SDPA / DeepCompile (ppo_dc1_fa1_*)
 
