@@ -82,3 +82,9 @@ ray job submit --address=http://0.0.0.0:8265 \
    # Enable flash attn
    #  --flash_attn \
 ```
+
+# Issues
+
+* Flash Attention currently doesn't work with compiler
+  * [Verification script](https://github.com/tohtana/actor_debug_compile)
+  * We can check again when PyTorch or Flash Attention is updated
