@@ -93,4 +93,7 @@ You can use a [launcher script](https://gist.github.com/tohtana/c941c818ce6ed265
 
 # Benchmark
 
+Branches used
+* OpenRLHF: [tohtana:tohtana/dc_pad_seq_dbg](https://github.com/tohtana/OpenRLHF/commit/846d734c776371f2b86f3d0a481182d1c34f767c)
+* DeepSpeed: [tohtana/dc_z1_no_sync](https://github.com/deepspeedai/DeepSpeed/commit/b6c70f9212cff46d782a3da291fc6138cd8da8d3)
 
