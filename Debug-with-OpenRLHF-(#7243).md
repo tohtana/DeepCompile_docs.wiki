@@ -71,10 +71,19 @@ Conditions
 - GPUs: 4xH200
 - Flash Attention / No DeepCompile (ppo_dc1_fa0_*) or SDPA / DeepCompile (ppo_dc1_fa1_*)
 
-Forward time
+Forward time (ZeRO1)
 
 ![image](https://github.com/user-attachments/assets/58be7b00-862a-49d3-881a-2e16c8a29545)
 
-Backward time
+Backward time (ZeRO1)
 
 ![image](https://github.com/user-attachments/assets/d1567dcb-2c58-4676-9d98-42aadbad8cb7)
+
+
+Forward time (ZeRO3)
+
+![image](https://github.com/user-attachments/assets/9edad8ef-d4ea-4eb6-bd71-9ec6c2a757d6)
+
+Backward time (ZeRO3)
+
+![image](https://github.com/user-attachments/assets/45bf56ae-275d-49e5-a109-eaa898575cb4)
