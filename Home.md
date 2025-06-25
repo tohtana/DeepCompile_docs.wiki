@@ -15,6 +15,14 @@
 * [deepspeedai/DeepSpeed#7229](https://github.com/deepspeedai/DeepSpeed/issues/7229)
 * [deepspeedai/DeepSpeed#7311](https://github.com/deepspeedai/DeepSpeed/issues/7311)
 
+## Tools
+
+* [Compare losses, computation times, and memory usages](https://github.com/tohtana/ds_verify_loss)
+* [Check compatibility with FlashAttention (OpenRLHF settings)](https://github.com/tohtana/actor_debug_compile)
+* [Training with dynamic lengths and grad mode changes](https://github.com/tohtana/run_actor_only)
+  * Useful to test recompilation
+  * Mimic settings in OpenRLHF
+
 ## Features
 
 * Reuse optimized graphs
